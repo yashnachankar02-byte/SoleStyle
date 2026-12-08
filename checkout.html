@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | SoleStyle</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            SOLE<span>STYLE.</span>
+        </a>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="cart.html">
+                My Bag <span id="bag-count">0</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">ALMOST YOURS</p>
+
+            <h1>CHECKOUT</h1>
+
+            <p>Enter your details to complete your order.</p>
+
+        </div>
+
+
+        <div class="checkout-layout">
+
+
+            <!-- Customer Details Form -->
+            <form id="checkout-form" class="checkout-form">
+
+                <h2>DELIVERY DETAILS</h2>
+
+
+                <label for="customer-name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+
+                <label for="customer-email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="customer-email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label for="customer-phone">
+                    Phone Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="Enter your 10 digit phone number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+
+                <label for="customer-address">
+                    Delivery Address
+                </label>
+
+                <textarea
+                    id="customer-address"
+                    placeholder="Enter your complete address"
+                    required
+                ></textarea>
+
+
+                <label for="payment-method">
+                    Payment Method
+                </label>
+
+                <select id="payment-method" required>
+
+                    <option value="">
+                        Select payment method
+                    </option>
+
+                    <option value="Cash on Delivery">
+                        Cash on Delivery
+                    </option>
+
+                    <option value="Demo Online Payment">
+                        Demo Online Payment
+                    </option>
+
+                </select>
+
+
+                <button type="submit" class="btn">
+
+                    PLACE ORDER
+
+                </button>
+
+            </form>
+
+
+            <!-- Order Summary -->
+            <div class="checkout-summary">
+
+                <h2>YOUR ORDER</h2>
+
+
+                <div id="checkout-items">
+
+                    <!-- Selected shoes appear here -->
+
+                </div>
+
+
+                <div class="summary-row">
+
+                    <span>Total Amount</span>
+
+                    <strong id="checkout-total">
+                        ₹0
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Order Confirmation Message -->
+        <div id="order-message">
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>SOLESTYLE.</h2>
+
+        <p>Walk your way. Define your style.</p>
+
+        <p>© 2026 SoleStyle. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
