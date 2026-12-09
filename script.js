@@ -21,14 +21,14 @@ const products = [
         name: "Adidas Samba",
         brand: "Adidas",
         price: 4999,
-        image: "images/adidas-samba.webp"
+        image: "https://sneakerzh.ch/cdn/shop/files/Adidas_Samba_R_3d74e551-728b-4f1a-ba2d-4a45d9758f69.png?v=1749498480"
     },
     {
         id: 4,
         name: "Adidas Forum",
         brand: "Adidas",
         price: 5499,
-        image: "images/adidas-forum.webp"
+        image: "https://res.cloudinary.com/dtc2q8arn/image/upload/v1721124224/Go%20Live%20images/BB5478/BB5478_1_FOOTWEAR_Photography_Side_Lateral_Center_View_grey_emxx3i.jpg"
     },
     {
         id: 5,
@@ -42,7 +42,7 @@ const products = [
         name: "Puma Sport Sneakers",
         brand: "Puma",
         price: 4599,
-        image: "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=700&q=85"
+        image: "https://images.puma.net/images/406070/07/sv01/fnd/BRA/w/2000/h/2000/"
     },
     {
         id: 7,
@@ -56,21 +56,21 @@ const products = [
         name: "New Balance Classic",
         brand: "New Balance",
         price: 5999,
-        image: "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=85"
+        image: "https://www.stuartslondon.com/cdn/shop/files/1737732948-89407400.jpg?v=1764376655&width=1024"
     },
     {
         id: 9,
         name: "Reebok Classic",
         brand: "Reebok",
         price: 4299,
-        image: "images/reebok-classic.webp"
+        image: "https://www.reebok.com/collections/classic-leather-shoes/products/reebok-classic-leather-shoes-ftwr-white-blue-gum-107421?utm_source=chatgpt.com"
     },
     {
         id: 10,
         name: "Reebok Sports Shoes",
         brand: "Reebok",
         price: 4799,
-        image: "images/reebok-sports.webp"
+        image: "https://intersport-de.imgdn.net/fsi/server?effects=Pad%28cc%2Cffffff%29%2CMatte%28FFFFFF%29&height=800&source=marktplatz%2Fproduktiv%2F142%2FGY0953%2FGY0953_000_BILD01_20211216.jpg&type=image&width=800"
     }
 ];
 
