@@ -1,4 +1,3 @@
-
 // SOLESTYLE - PRODUCT DATA
 
 const products = [
@@ -25,7 +24,7 @@ const products = [
     },
     {
         id: 4,
-        name: "Adidas Forum",
+        name: "Adidas Gazelle",
         brand: "Adidas",
         price: 5499,
         image: "https://res.cloudinary.com/dtc2q8arn/image/upload/v1721124224/Go%20Live%20images/BB5478/BB5478_1_FOOTWEAR_Photography_Side_Lateral_Center_View_grey_emxx3i.jpg"
@@ -35,42 +34,42 @@ const products = [
         name: "Puma Running Shoes",
         brand: "Puma",
         price: 3999,
-        image: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=700&q=85"
+        image: "https://images.puma.net/images/406070/07/sv01/fnd/BRA/w/2000/h/2000/"
     },
     {
         id: 6,
         name: "Puma Sport Sneakers",
         brand: "Puma",
         price: 4599,
-        image: "https://images.puma.net/images/406070/07/sv01/fnd/BRA/w/2000/h/2000/"
+        image: "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=700&q=85"
     },
     {
         id: 7,
         name: "New Balance 574",
         brand: "New Balance",
         price: 6499,
-        image: "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=700&q=85"
+        image: "https://www.stuartslondon.com/cdn/shop/files/1737732948-89407400.jpg?v=1764376655&width=1024"
     },
     {
         id: 8,
         name: "New Balance Classic",
         brand: "New Balance",
         price: 5999,
-        image: "https://www.stuartslondon.com/cdn/shop/files/1737732948-89407400.jpg?v=1764376655&width=1024"
+        image: "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=85"
     },
     {
         id: 9,
         name: "Reebok Classic",
         brand: "Reebok",
         price: 4299,
-        image: "https://www.reebok.com/collections/classic-leather-shoes/products/reebok-classic-leather-shoes-ftwr-white-blue-gum-107421?utm_source=chatgpt.com"
+        image: "https://intersport-de.imgdn.net/fsi/server?effects=Pad%28cc%2Cffffff%29%2CMatte%28FFFFFF%29&height=800&source=marktplatz%2Fproduktiv%2F142%2FGY0953%2FGY0953_000_BILD01_20211216.jpg&type=image&width=800"
     },
     {
         id: 10,
-        name: "Reebok Sports Shoes",
+        name: "Reebok Classic Leather",
         brand: "Reebok",
         price: 4799,
-        image: "https://intersport-de.imgdn.net/fsi/server?effects=Pad%28cc%2Cffffff%29%2CMatte%28FFFFFF%29&height=800&source=marktplatz%2Fproduktiv%2F142%2FGY0953%2FGY0953_000_BILD01_20211216.jpg&type=image&width=800"
+        image: "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=700&q=85"
     }
 ];
 
@@ -285,7 +284,7 @@ function displayCheckout() {
 
     if (cart.length === 0) {
         checkoutItems.innerHTML = `
-            <p>Your cart is empty. 
+            <p>Your cart is empty.
             <a href="index.html">Continue shopping</a></p>
         `;
 
