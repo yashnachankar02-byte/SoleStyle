@@ -1,11 +1,14 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Shopping Bag | SoleStyle</title>
+    <title>My Bag | SoleStyle</title>
+
     <link rel="stylesheet" href="style.css">
+
     <style>
         .cart-page {
             padding: 70px 8%;
@@ -134,47 +137,74 @@
 
 <body>
 
-    <div class="announcement-bar">
-        FREE SHIPPING ON ORDERS ABOVE ₹1,999
-    </div>
-
     <header class="navbar">
-        <a href="index.html" class="logo">SOLE<span>STYLE.</span></a>
+
+        <a href="index.html" class="logo">
+            SOLE<span>STYLE.</span>
+        </a>
+
+        <div class="announcement-bar">
+            FREE SHIPPING ON ORDERS ABOVE ₹1,999
+        </div>
 
         <nav class="nav-links">
             <a href="index.html">Home</a>
             <a href="index.html#brands">Brands</a>
             <a href="brand.html">Shop</a>
-            <a href="cart.html">Cart</a>
+            <a href="cart.html">
+                My Bag (<span id="bag-count">0</span>)
+            </a>
         </nav>
 
         <a href="cart.html" class="cart-link">
             BAG (<span id="cart-count">0</span>)
         </a>
+
     </header>
 
     <main class="cart-page">
 
-        <p class="eyebrow">YOUR SELECTION</p>
-        <h1>Shopping bag.</h1>
-        <p class="cart-intro">Your favourite sneakers, all in one place.</p>
+        <section class="cart-section">
 
-        <div id="cart-items">
-            <!-- Cart products loaded using JavaScript -->
-        </div>
+            <p class="eyebrow">YOUR SELECTION</p>
 
-        <div id="cart-summary">
-            <!-- Order summary loaded using JavaScript -->
-        </div>
+            <h1>MY BAG</h1>
+
+            <p class="cart-intro">
+                Your favourite sneakers, all in one place.
+            </p>
+
+            <div id="cart-items">
+                <!-- Products loaded using JavaScript -->
+            </div>
+
+            <div id="cart-summary">
+                <!-- Order summary loaded using JavaScript -->
+            </div>
+
+            <a href="checkout.html" class="btn checkout-btn">
+                PROCEED TO CHECKOUT
+            </a>
+
+            <p>
+                <a href="index.html" class="continue-link">
+                    Continue Shopping
+                </a>
+            </p>
+
+        </section>
 
     </main>
 
     <footer class="footer">
+
         <div class="footer-top">
+
             <div>
                 <a href="index.html" class="logo footer-logo">
                     SOLE<span>STYLE.</span>
                 </a>
+
                 <p>Find your style. Make every step count.</p>
             </div>
 
@@ -184,12 +214,14 @@
                 <a href="brand.html">Shop</a>
                 <a href="checkout.html">Checkout</a>
             </div>
+
         </div>
 
         <div class="footer-bottom">
             <p>© 2026 SOLESTYLE. ALL RIGHTS RESERVED.</p>
             <p>STEP INTO YOUR STYLE.</p>
         </div>
+
     </footer>
 
     <script src="script.js"></script>
