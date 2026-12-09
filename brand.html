@@ -1,72 +1,135 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shop Sneakers | SoleStyle</title>
+
+    <title>Our Collection | SoleStyle</title>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
-    <div class="announcement-bar">
-        FREE SHIPPING ON ORDERS ABOVE ₹1,999
-    </div>
+    <!-- Navigation Bar -->
 
     <header class="navbar">
-        <a href="index.html" class="logo">SOLE<span>STYLE.</span></a>
+
+        <div class="announcement-bar">
+            FREE SHIPPING ON ORDERS ABOVE ₹1,999
+        </div>
+
+        <a href="index.html" class="logo">
+            SOLE<span>STYLE.</span>
+        </a>
 
         <nav class="nav-links">
+
             <a href="index.html">Home</a>
+
             <a href="index.html#brands">Brands</a>
+
             <a href="brand.html">Shop</a>
-            <a href="cart.html">Cart</a>
+
+            <a href="cart.html">
+                My Bag (<span id="bag-count">0</span>)
+            </a>
+
         </nav>
 
         <a href="cart.html" class="cart-link">
             BAG (<span id="cart-count">0</span>)
         </a>
+
     </header>
 
+
+    <!-- Brand Collection Section -->
+
     <main>
-        <section class="brands-section">
+
+        <section class="collection-section">
+
             <div class="section-heading">
-                <p class="eyebrow">THE SOLESTYLE COLLECTION</p>
 
-                <h2 id="brand-title">All Sneakers</h2>
+                <p class="eyebrow">SOLESTYLE COLLECTION</p>
 
-                <p>Find the perfect pair for every step.</p>
+                <h1 id="brand-title">OUR SHOES</h1>
+
+                <p>
+                    Choose your perfect pair.
+                </p>
+
             </div>
+
+
+            <!-- Products will load using JavaScript -->
 
             <div class="product-grid" id="product-list">
+
                 <!-- Products loaded using JavaScript -->
+
             </div>
+
         </section>
+
     </main>
 
+
+    <!-- Footer -->
+
     <footer class="footer">
+
         <div class="footer-top">
+
             <div>
+
                 <a href="index.html" class="logo footer-logo">
                     SOLE<span>STYLE.</span>
                 </a>
-                <p>Find your style. Make every step count.</p>
+
+                <p>
+                    Find your style. Make every step count.
+                </p>
+
             </div>
+
 
             <div class="footer-links">
+
                 <h4>EXPLORE</h4>
+
                 <a href="index.html">Home</a>
+
                 <a href="index.html#brands">Brands</a>
+
                 <a href="cart.html">Shopping Cart</a>
+
             </div>
+
         </div>
+
 
         <div class="footer-bottom">
+
             <p>© 2026 SOLESTYLE. ALL RIGHTS RESERVED.</p>
+
             <p>STEP INTO YOUR STYLE.</p>
+
         </div>
+
     </footer>
 
+
+    <!-- JavaScript -->
+
     <script src="script.js"></script>
+
 </body>
+
 </html>
