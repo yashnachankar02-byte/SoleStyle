@@ -1,195 +1,282 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkout | SoleStyle</title>
-
     <link rel="stylesheet" href="style.css">
 
+    <style>
+        .checkout-page {
+            padding: 65px 8%;
+            min-height: 70vh;
+        }
+
+        .checkout-page h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .checkout-intro {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 40px;
+        }
+
+        .checkout-layout {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .checkout-form {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .checkout-form h2,
+        .order-summary h2 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .checkout-form label {
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .checkout-form input,
+        .checkout-form textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            background: white;
+            font-family: inherit;
+            font-size: 13px;
+            outline: none;
+        }
+
+        .checkout-form input:focus,
+        .checkout-form textarea:focus {
+            border-color: #171717;
+        }
+
+        .checkout-form textarea {
+            min-height: 90px;
+            resize: vertical;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .order-summary {
+            padding: 30px;
+            background: #f6f6f4;
+        }
+
+        #checkout-items p {
+            padding: 12px 0;
+            border-bottom: 1px solid #ddd;
+            font-size: 13px;
+        }
+
+        .total-row {
+            margin-top: 20px;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .checkout-form button {
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        #order-message {
+            margin-top: 20px;
+            color: #247a43;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        @media (max-width: 700px) {
+            .checkout-page {
+                padding: 45px 6%;
+            }
+
+            .checkout-page h1 {
+                font-size: 38px;
+            }
+
+            .checkout-layout {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE ₹1,999
+    </div>
+
     <header class="navbar">
+        <a href="index.html" class="logo">SOLE<span>STYLE.</span></a>
 
-        <a href="index.html" class="logo">
-            SOLE<span>STYLE.</span>
-        </a>
-
-        <nav>
-
+        <nav class="nav-links">
             <a href="index.html">Home</a>
-
-            <a href="cart.html">
-                My Bag <span id="bag-count">0</span>
-            </a>
-
+            <a href="index.html#brands">Brands</a>
+            <a href="brand.html">Shop</a>
+            <a href="cart.html">Cart</a>
         </nav>
 
+        <a href="cart.html" class="cart-link">
+            BAG (<span id="cart-count">0</span>)
+        </a>
     </header>
 
+    <main class="checkout-page">
 
-    <!-- Checkout Section -->
-    <section class="checkout-section">
-
-        <div class="section-heading">
-
-            <p class="eyebrow">ALMOST YOURS</p>
-
-            <h1>CHECKOUT</h1>
-
-            <p>Enter your details to complete your order.</p>
-
-        </div>
-
+        <p class="eyebrow">ALMOST YOURS</p>
+        <h1>Checkout.</h1>
+        <p class="checkout-intro">
+            Complete your details to place your demo order.
+        </p>
 
         <div class="checkout-layout">
 
+            <form class="checkout-form" id="checkout-form">
 
-            <!-- Customer Details Form -->
-            <form id="checkout-form" class="checkout-form">
+                <h2>Customer details</h2>
 
-                <h2>DELIVERY DETAILS</h2>
+                <div class="form-group">
+                    <label for="customer-name">FULL NAME</label>
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
 
+                <div class="form-group">
+                    <label for="customer-email">EMAIL ADDRESS</label>
+                    <input
+                        type="email"
+                        id="customer-email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
 
-                <label for="customer-name">
-                    Full Name
-                </label>
+                <div class="form-group">
+                    <label for="customer-phone">PHONE NUMBER</label>
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        required>
+                </div>
 
-                <input
-                    type="text"
-                    id="customer-name"
-                    placeholder="Enter your full name"
-                    required
-                >
+                <div class="form-group">
+                    <label for="customer-address">DELIVERY ADDRESS</label>
+                    <textarea
+                        id="customer-address"
+                        placeholder="Enter your complete address"
+                        required></textarea>
+                </div>
 
+                <div class="form-group">
+                    <label for="customer-city">CITY</label>
+                    <input
+                        type="text"
+                        id="customer-city"
+                        placeholder="Enter your city"
+                        required>
+                </div>
 
-                <label for="customer-email">
-                    Email Address
-                </label>
+                <div class="form-group">
+                    <label for="customer-pincode">PINCODE</label>
+                    <input
+                        type="text"
+                        id="customer-pincode"
+                        placeholder="Enter 6-digit pincode"
+                        pattern="[0-9]{6}"
+                        maxlength="6"
+                        required>
+                </div>
 
-                <input
-                    type="email"
-                    id="customer-email"
-                    placeholder="Enter your email"
-                    required
-                >
+                <div class="form-group">
+                    <label for="payment-method">PAYMENT METHOD</label>
+                    <select
+                        id="payment-method"
+                        required
+                        style="padding:15px; border:1px solid #ddd; background:white;">
+                        <option value="">Select payment method</option>
+                        <option value="Cash on Delivery">Cash on Delivery</option>
+                        <option value="Demo UPI">UPI (Demo Only)</option>
+                    </select>
+                </div>
 
-
-                <label for="customer-phone">
-                    Phone Number
-                </label>
-
-                <input
-                    type="tel"
-                    id="customer-phone"
-                    placeholder="Enter your 10 digit phone number"
-                    pattern="[0-9]{10}"
-                    maxlength="10"
-                    required
-                >
-
-
-                <label for="customer-address">
-                    Delivery Address
-                </label>
-
-                <textarea
-                    id="customer-address"
-                    placeholder="Enter your complete address"
-                    required
-                ></textarea>
-
-
-                <label for="payment-method">
-                    Payment Method
-                </label>
-
-                <select id="payment-method" required>
-
-                    <option value="">
-                        Select payment method
-                    </option>
-
-                    <option value="Cash on Delivery">
-                        Cash on Delivery
-                    </option>
-
-                    <option value="Demo Online Payment">
-                        Demo Online Payment
-                    </option>
-
-                </select>
-
-
-                <button type="submit" class="btn">
-
-                    PLACE ORDER
-
+                <button type="submit" class="btn btn-dark">
+                    PLACE DEMO ORDER
                 </button>
+
+                <div id="order-message"></div>
 
             </form>
 
-
-            <!-- Order Summary -->
-            <div class="checkout-summary">
-
-                <h2>YOUR ORDER</h2>
-
+            <div class="order-summary">
+                <h2>Your order</h2>
 
                 <div id="checkout-items">
-
-                    <!-- Selected shoes appear here -->
-
+                    <!-- Products loaded using JavaScript -->
                 </div>
 
-
-                <div class="summary-row">
-
-                    <span>Total Amount</span>
-
-                    <strong id="checkout-total">
-                        ₹0
-                    </strong>
-
+                <div class="total-row">
+                    Total: <span id="checkout-total">₹0</span>
                 </div>
-
             </div>
 
         </div>
+    </main>
 
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <a href="index.html" class="logo footer-logo">
+                    SOLE<span>STYLE.</span>
+                </a>
+                <p>Find your style. Make every step count.</p>
+            </div>
 
-        <!-- Order Confirmation Message -->
-        <div id="order-message">
-
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="brand.html">Shop</a>
+                <a href="cart.html">Shopping Cart</a>
+            </div>
         </div>
 
-    </section>
-
-
-    <!-- Footer -->
-    <footer>
-
-        <h2>SOLESTYLE.</h2>
-
-        <p>Walk your way. Define your style.</p>
-
-        <p>© 2026 SoleStyle. All Rights Reserved.</p>
-
+        <div class="footer-bottom">
+            <p>© 2026 SOLESTYLE. ALL RIGHTS RESERVED.</p>
+            <p>STEP INTO YOUR STYLE.</p>
+        </div>
     </footer>
 
-
-    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
-
 </html>
