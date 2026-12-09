@@ -4,174 +4,193 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>SoleStyle | Premium Shoes</title>
-
+    <title>SoleStyle | Premium Sneakers</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        FREE SHIPPING ON ORDERS ABOVE ₹1,999
+    </div>
+
+    <!-- Navigation -->
     <header class="navbar">
+        <a href="index.html" class="logo">SOLE<span>STYLE.</span></a>
 
-        <a href="index.html" class="logo">
-            SOLE<span>STYLE.</span>
-        </a>
-
-        <nav>
-            <a href="index.html">Home</a>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
             <a href="#brands">Brands</a>
-            <a href="cart.html">
-                My Bag <span id="bag-count">0</span>
-            </a>
+            <a href="#featured">Shop</a>
+            <a href="cart.html">Cart</a>
         </nav>
 
+        <a href="cart.html" class="cart-link">
+            BAG (<span id="cart-count">0</span>)
+        </a>
     </header>
 
-    <!-- Homepage Banner -->
-    <section class="hero">
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">THE SNEAKER COLLECTION</p>
+                <h1>Step into<br>your <span>style.</span></h1>
+                <p class="hero-description">
+                    Discover sneakers that define your look.
+                    Find your perfect pair from the world's leading brands.
+                </p>
 
-        <div class="hero-content">
-
-            <p class="eyebrow">STEP INTO YOUR STYLE</p>
-
-            <h1>
-                FIND YOUR<br>
-                PERFECT PAIR.
-            </h1>
-
-            <p>
-                Discover premium footwear from
-                the world's leading brands.
-            </p>
-
-            <a href="#brands" class="btn">
-                EXPLORE COLLECTION
-            </a>
-
-        </div>
-
-        <div class="hero-image">
-
-            <img
-                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900"
-                alt="Sports Shoe"
-            >
-
-        </div>
-
-    </section>
-
-    <!-- Brands Section -->
-    <section class="brands-section" id="brands">
-
-        <div class="section-heading">
-
-            <p class="eyebrow">OUR COLLECTION</p>
-
-            <h2>SHOP BY BRAND</h2>
-
-            <p>
-                Explore shoes from your favourite brands.
-            </p>
-
-        </div>
-
-        <div class="brand-grid">
-
-            <!-- Nike -->
-            <div class="brand-card"
-                 onclick="openBrand('Nike')">
-
-                <h2>NIKE</h2>
-
-                <p>JUST DO IT.</p>
-
-                <span>EXPLORE →</span>
-
+                <div class="hero-buttons">
+                    <a href="#featured" class="btn btn-dark">SHOP NOW</a>
+                    <a href="#brands" class="btn btn-outline">EXPLORE BRANDS</a>
+                </div>
             </div>
 
-            <!-- Adidas -->
-            <div class="brand-card"
-                 onclick="openBrand('Adidas')">
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=85"
+                    alt="Featured red sneaker">
+            </div>
+        </section>
 
-                <h2>ADIDAS</h2>
+        <!-- Style Ticker -->
+        <section class="ticker">
+            <span>NIKE</span>
+            <span>ADIDAS</span>
+            <span>PUMA</span>
+            <span>NEW BALANCE</span>
+            <span>REEBOK</span>
+        </section>
 
-                <p>IMPOSSIBLE IS NOTHING.</p>
-
-                <span>EXPLORE →</span>
-
+        <!-- Brands -->
+        <section class="brands-section" id="brands">
+            <div class="section-heading">
+                <p class="eyebrow">FIND YOUR BRAND</p>
+                <h2>Shop by brand.</h2>
+                <p>Explore collections from the brands you love.</p>
             </div>
 
-            <!-- Puma -->
-            <div class="brand-card"
-                 onclick="openBrand('Puma')">
+            <div class="brand-grid">
+                <a href="brand.html?brand=Nike" class="brand-card">
+                    <span>01</span>
+                    <h3>NIKE</h3>
+                    <p>JUST DO IT.</p>
+                    <b>EXPLORE →</b>
+                </a>
 
-                <h2>PUMA</h2>
+                <a href="brand.html?brand=Adidas" class="brand-card">
+                    <span>02</span>
+                    <h3>ADIDAS</h3>
+                    <p>IMPOSSIBLE IS NOTHING.</p>
+                    <b>EXPLORE →</b>
+                </a>
 
-                <p>FOREVER FASTER.</p>
+                <a href="brand.html?brand=Puma" class="brand-card">
+                    <span>03</span>
+                    <h3>PUMA</h3>
+                    <p>FOREVER FASTER.</p>
+                    <b>EXPLORE →</b>
+                </a>
 
-                <span>EXPLORE →</span>
+                <a href="brand.html?brand=New Balance" class="brand-card">
+                    <span>04</span>
+                    <h3>NEW BALANCE</h3>
+                    <p>FEARLESSLY INDEPENDENT.</p>
+                    <b>EXPLORE →</b>
+                </a>
 
+                <a href="brand.html?brand=Reebok" class="brand-card">
+                    <span>05</span>
+                    <h3>REEBOK</h3>
+                    <p>BE MORE HUMAN.</p>
+                    <b>EXPLORE →</b>
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="products-section" id="featured">
+            <div class="section-heading">
+                <p class="eyebrow">HANDPICKED FOR YOU</p>
+                <h2>Featured sneakers.</h2>
+                <p>Our favourite picks for your everyday style.</p>
             </div>
 
-            <!-- New Balance -->
-            <div class="brand-card"
-                 onclick="openBrand('New Balance')">
-
-                <h2>NEW BALANCE</h2>
-
-                <p>FEARLESSLY INDEPENDENT.</p>
-
-                <span>EXPLORE →</span>
-
+            <div class="product-grid" id="featured-products">
+                <!-- Products will be loaded using JavaScript -->
             </div>
 
-            <!-- Reebok -->
-            <div class="brand-card"
-                 onclick="openBrand('Reebok')">
+            <div class="center-button">
+                <a href="brand.html" class="btn btn-dark">VIEW ALL PRODUCTS</a>
+            </div>
+        </section>
 
-                <h2>REEBOK</h2>
+        <!-- New Arrivals -->
+        <section class="new-arrivals">
+            <div>
+                <p class="eyebrow">FRESH ON THE SHELF</p>
+                <h2>New arrivals.<br>New energy.</h2>
+                <p>Upgrade your sneaker game with the latest styles.</p>
+                <a href="brand.html" class="btn btn-light">DISCOVER MORE</a>
+            </div>
+        </section>
 
-                <p>SPORT THE UNEXPECTED.</p>
-
-                <span>EXPLORE →</span>
-
+        <!-- Why Shop With Us -->
+        <section class="benefits">
+            <div class="benefit">
+                <h3>01 / DELIVERY</h3>
+                <p>Free shipping above ₹1,999</p>
             </div>
 
-        </div>
+            <div class="benefit">
+                <h3>02 / RETURNS</h3>
+                <p>Easy 7-day returns</p>
+            </div>
 
-    </section>
+            <div class="benefit">
+                <h3>03 / PAYMENT</h3>
+                <p>Secure checkout experience</p>
+            </div>
 
-    <!-- About Section -->
-    <section class="about-section">
-
-        <p class="eyebrow">ABOUT SOLESTYLE</p>
-
-        <h2>STYLE THAT MOVES WITH YOU.</h2>
-
-        <p>
-            We bring together iconic footwear brands
-            in one place. Find your style, choose your
-            favourite pair and shop with ease.
-        </p>
-
-    </section>
+            <div class="benefit">
+                <h3>04 / QUALITY</h3>
+                <p>Premium sneaker collections</p>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
+        <div class="footer-top">
+            <div>
+                <a href="index.html" class="logo footer-logo">
+                    SOLE<span>STYLE.</span>
+                </a>
+                <p>Find your style. Make every step count.</p>
+            </div>
 
-        <h2>SOLESTYLE.</h2>
+            <div class="footer-links">
+                <h4>EXPLORE</h4>
+                <a href="#home">Home</a>
+                <a href="#brands">Brands</a>
+                <a href="#featured">Shop</a>
+                <a href="cart.html">Shopping Cart</a>
+            </div>
 
-        <p>Walk your way. Define your style.</p>
+            <div class="footer-links">
+                <h4>YOUR ACCOUNT</h4>
+                <a href="cart.html">My Cart</a>
+                <a href="checkout.html">Checkout</a>
+            </div>
+        </div>
 
-        <p>© 2026 SoleStyle. All Rights Reserved.</p>
-
+        <div class="footer-bottom">
+            <p>© 2026 SOLESTYLE. ALL RIGHTS RESERVED.</p>
+            <p>STEP INTO YOUR STYLE.</p>
+        </div>
     </footer>
 
-    <!-- JavaScript -->
     <script src="script.js"></script>
-
 </body>
 </html>
